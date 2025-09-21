@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() { return request.auth != null; }
+    function isOwner(uid) { return isSignedIn() && request.auth.uid == uid; }
+    function isAdmin() { return isSignedIn() && request.auth.token.role == 'admin'; }
+
+    match /users/{uid} {
+      allow read: if isSignedIn();
+      allow create: if isOwner(request.auth.uid);
+      allow update, delete: if isOwner(uid) || isAdmin();
+    }
+
+    match /listings/{listingId} {
+      allow read: if true;
+      allow create: if isSignedIn() &&
+                    request.resource.data.ownerId == request.auth.uid &&
+                    request.resource.data.status == 'pending';
+      allow update, delete: if isAdmin() ||
+        (isSignedIn() && resource.data.ownerId == request.auth.uid &&
+         resource.data.status in ['pending','rejected']);
+    }
+
+    match /favorites/{uid}/items/{listingId} { allow read, write: if isOwner(uid); }
+
+    match /reports/{reportId} {
+      allow create: if isSignedIn();
+      allow read, delete: if isAdmin();
+    }
+
+    match /chats/{chatId} {
+      allow read, create: if isSignedIn();
+      allow update, delete: if isAdmin();
+    }
+
+    match /chats/{chatId}/messages/{messageId} {
+      allow read, create: if isSignedIn();
+      allow delete: if isAdmin();
+    }
+
+    match /taxonomies/{docId} { allow read: if true; allow write: if isAdmin(); }
+
+    match /savedSearches/{uid}/items/{searchId} { allow read, write: if isOwner(uid); }
+  }
+}

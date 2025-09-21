@@ -1,0 +1,30 @@
+{
+  "cars": {
+    "Volkswagen": ["Golf 5","Golf 6","Golf 7","Passat B6","Passat B7","Tiguan","Polo"],
+    "Škoda": ["Octavia","Fabia","Superb","Karoq","Kodiaq"],
+    "Audi": ["A3","A4","A6","Q3","Q5"],
+    "BMW": ["1 Series","3 Series","5 Series","X1","X3","X5"],
+    "Mercedes-Benz": ["A-Class","C-Class","E-Class","GLC","ML"],
+    "Opel": ["Corsa","Astra","Insignia","Zafira"],
+    "Renault": ["Clio","Megane","Kadjar","Scenic"],
+    "Peugeot": ["208","308","3008","508"],
+    "Toyota": ["Yaris","Corolla","Auris","RAV4"],
+    "Fiat": ["Punto","500","Tipo"],
+    "Hyundai": ["i20","i30","Tucson"],
+    "Kia": ["Rio","Ceed","Sportage"]
+  },
+  "motorcycles": {
+    "Yamaha": ["MT-07","MT-09","Tracer 700","R6"],
+    "Honda": ["CB500F","CBR600RR","NC750X","Africa Twin"],
+    "BMW": ["F800GS","R1200GS","S1000RR"],
+    "KTM": ["Duke 390","Duke 690","Adventure 790"],
+    "Suzuki": ["GSX-R600","V-Strom 650","SV650"]
+  },
+  "vans": {
+    "Volkswagen": ["Transporter T5","Transporter T6","Caddy"],
+    "Mercedes-Benz": ["Vito","V-Class","Sprinter"],
+    "Renault": ["Trafic","Master"],
+    "Opel": ["Vivaro","Movano"],
+    "Ford": ["Transit","Transit Custom","Tourneo"]
+  }
+}

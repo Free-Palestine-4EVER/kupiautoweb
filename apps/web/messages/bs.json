@@ -1,0 +1,89 @@
+{
+  "navigation": {
+    "home": "Početna",
+    "listings": "Svi oglasi",
+    "cars": "Automobili",
+    "motorcycles": "Motocikli",
+    "vans": "Komercijalna vozila",
+    "sell": "Objavi oglas",
+    "profile": "Profil",
+    "signin": "Prijavi se",
+    "signup": "Registruj se",
+    "signout": "Odjavi se",
+    "myProfile": "Moj profil",
+    "myListings": "Moji oglasi",
+    "favorites": "Omiljeni oglasi",
+    "messages": "Poruke"
+  },
+  "search": {
+    "title": "Pametna pretraga vozila",
+    "description": "Opišite šta tražite prirodnim jezikom - npr. \"golf 7 2015 do 120.000 km ispod 15.000 KM blizu Sarajeva\"",
+    "placeholder": "Pretražite po marki, modelu, godini, cijeni, lokaciji...",
+    "searchButton": "Pretraži",
+    "popularSearches": "Popularne pretrage:",
+    "searching": "Pretražujem..."
+  },
+  "hero": {
+    "title": "Pronađi svoje",
+    "titleHighlight": "savršeno vozilo",
+    "description": "Najveća tržnica rabljenih automobila, motocikala i komercijalnih vozila u Bosni i Hercegovini. Kupi ili prodaj svoj automobil brzo i sigurno.",
+    "browseListings": "Pregledaj oglase",
+    "postListing": "Objavi oglas",
+    "categories": {
+      "cars": {
+        "title": "Automobili",
+        "description": "Pronađi svoj idealan auto"
+      },
+      "motorcycles": {
+        "title": "Motocikli",
+        "description": "Motocikli i skuteri"
+      },
+      "vans": {
+        "title": "Komercijalna",
+        "description": "Dostavna i komercijalna vozila"
+      }
+    }
+  },
+  "categories": {
+    "title": "Kategorije vozila",
+    "description": "Pronađi vozilo koje odgovara tvojim potrebama",
+    "availableListings": "dostupnih oglasa",
+    "features": {
+      "marketPrices": {
+        "title": "Tržišne cijene",
+        "description": "Pravedne cijene na osnovu tržišnih analiza"
+      },
+      "verifiedSellers": {
+        "title": "Provjereni prodavci",
+        "description": "Svi prodavci su verificirani"
+      },
+      "securePurchase": {
+        "title": "Sigurna kupovina",
+        "description": "Zaštićeni plaćanje i prenos vlasništva"
+      }
+    }
+  },
+  "featured": {
+    "title": "Izdvojeni oglasi",
+    "description": "Najnoviji i najpopularniji oglasi na platformi",
+    "viewAll": "Pogledaj sve oglase"
+  },
+  "footer": {
+    "description": "Najveća tržnica vozila u Bosni i Hercegovini. Sigurno, brzo i povjerljivo.",
+    "quickLinks": "Brzi linkovi",
+    "categories": "Kategorije",
+    "contact": "Kontakt",
+    "allRights": "Sva prava zadržana.",
+    "terms": "Uslovi korišćenja",
+    "privacy": "Politika privatnosti",
+    "cookies": "Cookies"
+  },
+  "listing": {
+    "year": "godina",
+    "mileage": "kilometraža",
+    "fuel": "gorivo",
+    "transmission": "menjač",
+    "location": "lokacija",
+    "price": "cijena"
+  }
+}

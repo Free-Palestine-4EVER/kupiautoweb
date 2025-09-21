@@ -1,0 +1,89 @@
+{
+  "navigation": {
+    "home": "Home",
+    "listings": "All Listings",
+    "cars": "Cars",
+    "motorcycles": "Motorcycles",
+    "vans": "Commercial Vehicles",
+    "sell": "Post Listing",
+    "profile": "Profile",
+    "signin": "Sign In",
+    "signup": "Sign Up",
+    "signout": "Sign Out",
+    "myProfile": "My Profile",
+    "myListings": "My Listings",
+    "favorites": "Favorite Listings",
+    "messages": "Messages"
+  },
+  "search": {
+    "title": "Smart Vehicle Search",
+    "description": "Describe what you're looking for in natural language - e.g. \"golf 7 2015 under 120,000 km below 15,000 KM near Sarajevo\"",
+    "placeholder": "Search by brand, model, year, price, location...",
+    "searchButton": "Search",
+    "popularSearches": "Popular searches:",
+    "searching": "Searching..."
+  },
+  "hero": {
+    "title": "Find your",
+    "titleHighlight": "perfect vehicle",
+    "description": "The largest marketplace for used cars, motorcycles, and commercial vehicles in Bosnia & Herzegovina. Buy or sell your vehicle quickly and safely.",
+    "browseListings": "Browse Listings",
+    "postListing": "Post Listing",
+    "categories": {
+      "cars": {
+        "title": "Cars",
+        "description": "Find your ideal car"
+      },
+      "motorcycles": {
+        "title": "Motorcycles",
+        "description": "Motorcycles and scooters"
+      },
+      "vans": {
+        "title": "Commercial",
+        "description": "Delivery and commercial vehicles"
+      }
+    }
+  },
+  "categories": {
+    "title": "Vehicle Categories",
+    "description": "Find a vehicle that meets your needs",
+    "availableListings": "available listings",
+    "features": {
+      "marketPrices": {
+        "title": "Market Prices",
+        "description": "Fair prices based on market analysis"
+      },
+      "verifiedSellers": {
+        "title": "Verified Sellers",
+        "description": "All sellers are verified"
+      },
+      "securePurchase": {
+        "title": "Secure Purchase",
+        "description": "Protected payment and ownership transfer"
+      }
+    }
+  },
+  "featured": {
+    "title": "Featured Listings",
+    "description": "Latest and most popular listings on the platform",
+    "viewAll": "View All Listings"
+  },
+  "footer": {
+    "description": "The largest vehicle marketplace in Bosnia & Herzegovina. Safe, fast, and reliable.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contact": "Contact",
+    "allRights": "All rights reserved.",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookies"
+  },
+  "listing": {
+    "year": "year",
+    "mileage": "mileage",
+    "fuel": "fuel",
+    "transmission": "transmission",
+    "location": "location",
+    "price": "price"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "kupi-auto",
+  "version": "1.0.0",
+  "description": "BiH Car Marketplace - Buy and sell cars, motorcycles, and vans in Bosnia & Herzegovina",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "typecheck": "turbo run typecheck",
+    "seed:taxonomy": "tsx scripts/seedTaxonomy.ts",
+    "seed:listings": "tsx scripts/seedListings.ts",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.4",
+    "tsx": "^4.7.1"
+  },
+  "packageManager": "pnpm@8.15.6"
+}
